@@ -1,0 +1,4 @@
+ Nas linha 8, 13 e 16 do script.js está com aspas simples, mas tem que ser com aspas duplas;
+ Na linha 16 está escrito "console.error", mas tem que ser "console.log";
+ A função "id" está escrita de dois modos diferentes ("id" e "ID");
+ Na linha 15 está escrito "catch", mas o correto é "catch(erro)";
